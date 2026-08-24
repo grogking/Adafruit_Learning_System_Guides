@@ -1,0 +1,37 @@
+{
+  "gates": {
+    "divisible": true,
+    "indexed": true,
+    "trans0": true,
+    "bmp3": true,
+    "ram": true,
+    "pixels": true,
+    "clip_frac": true,
+    "trans0_used": true
+  },
+  "scores": {
+    "pre_jitter": 1.727,
+    "post_jitter": 0.212,
+    "occupancy": 0.238,
+    "loop_ssim": 0.935,
+    "adj_ssim": 0.954,
+    "mid_contrast": 0.048,
+    "unique_colors": 5,
+    "bitmap_bytes": 4096,
+    "file_size": 4174,
+    "bits": 4,
+    "period": null
+  },
+  "hints": [],
+  "composite": 0.881,
+  "pass": true,
+  "source": "examples/walk_cycle_synth.gif",
+  "output": "sprite.bmp",
+  "preview": "sprite.gif",
+  "tile": 32,
+  "frames": 8,
+  "palette_size": 6,
+  "chroma": "#FF00FF",
+  "sample": "even",
+  "anchor": "feet"
+}

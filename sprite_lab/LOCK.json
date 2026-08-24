@@ -1,0 +1,7 @@
+{
+  "holder": null,
+  "phase": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "note": "ISO-8601 UTC. Stale if expires_at is past. TTL 25 minutes."
+}

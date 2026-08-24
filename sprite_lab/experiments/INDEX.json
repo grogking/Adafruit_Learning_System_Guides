@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "fixture": "fixtures/walk_cycle_synth.gif",
+  "fixture_sha256": null,
+  "metric_weights": {
+    "loop_error": 0.35,
+    "jitter": 0.25,
+    "palette_size": 0.15,
+    "frame_uniqueness": 0.25
+  },
+  "hard_gates": {
+    "frame_count": [6, 16],
+    "loop_error_min": 0.70,
+    "jitter_min": 0.60
+  },
+  "rounds": [
+    {
+      "id": 1,
+      "goal": "Separate temporal sampling vs motion keyframes vs pixel-art cleanup on a synthetic looping walk.",
+      "experiments": ["R001-A", "R001-B", "R001-C"]
+    }
+  ],
+  "results": [],
+  "best": null,
+  "tried_fingerprints": [
+    "uniform-time-subsample",
+    "flow-arc-keyframes",
+    "chroma-stabilize-quantize"
+  ]
+}

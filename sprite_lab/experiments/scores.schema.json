@@ -1,0 +1,16 @@
+{
+  "id": "R00N-X",
+  "hard_fail": false,
+  "composite": 0.0,
+  "loop_error": 0.0,
+  "jitter": 0.0,
+  "palette_size": 0.0,
+  "frame_uniqueness": 0.0,
+  "frame_count_ok": 1,
+  "raw": {
+    "n_frames": 0,
+    "n_colors": 0,
+    "centroid_std_px": 0.0,
+    "ahash_dupes": 0
+  }
+}

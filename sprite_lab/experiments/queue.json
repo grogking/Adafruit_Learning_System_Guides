@@ -1,0 +1,8 @@
+{
+  "round": 1,
+  "cards": [
+    {"id": "R001-A", "status": "queued", "dir": "experiments/round-001/R001-A-uniform-subsample"},
+    {"id": "R001-B", "status": "queued", "dir": "experiments/round-001/R001-B-flow-arc-keyframes"},
+    {"id": "R001-C", "status": "queued", "dir": "experiments/round-001/R001-C-stabilize-quantize"}
+  ]
+}

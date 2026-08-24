@@ -1,0 +1,39 @@
+{
+  "gates": {
+    "divisible": true,
+    "indexed": true,
+    "trans0": true,
+    "bmp3": true,
+    "ram": true,
+    "pixels": true,
+    "clip_frac": true,
+    "trans0_used": true
+  },
+  "scores": {
+    "pre_jitter": 1.298,
+    "post_jitter": 0.251,
+    "occupancy": 0.237,
+    "loop_ssim": 0.952,
+    "adj_ssim": 0.971,
+    "mid_contrast": 0.069,
+    "unique_colors": 5,
+    "bitmap_bytes": 4096,
+    "file_size": 4174,
+    "bits": 4,
+    "period": 12
+  },
+  "hints": [
+    "adjacent frames are almost identical; try fewer --frames"
+  ],
+  "composite": 0.735,
+  "pass": true,
+  "source": "/workspace/AI_Sprite_Pipeline/sprite_lab/fixtures/walk_cycle_synth.gif",
+  "output": "/workspace/AI_Sprite_Pipeline/sprite_lab/experiments/round-001/loop/sprite.bmp",
+  "preview": "/workspace/AI_Sprite_Pipeline/sprite_lab/experiments/round-001/loop/sprite.gif",
+  "tile": 32,
+  "frames": 8,
+  "palette_size": 6,
+  "chroma": "#FF00FF",
+  "sample": "loop",
+  "anchor": "feet"
+}

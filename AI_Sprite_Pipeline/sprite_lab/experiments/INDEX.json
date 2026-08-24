@@ -1,0 +1,103 @@
+{
+  "round": 1,
+  "fixture": "sprite_lab/fixtures/walk_cycle_synth.gif",
+  "winner": "even",
+  "promoted_default": "even",
+  "experiments": [
+    {
+      "id": "R001-even",
+      "method": "even",
+      "output": "sprite_lab/experiments/round-001/even/sprite.bmp",
+      "pass": true,
+      "composite": 0.881,
+      "scores": {
+        "pre_jitter": 1.727,
+        "post_jitter": 0.212,
+        "occupancy": 0.238,
+        "loop_ssim": 0.935,
+        "adj_ssim": 0.954,
+        "mid_contrast": 0.048,
+        "unique_colors": 5,
+        "bitmap_bytes": 4096,
+        "file_size": 4174,
+        "bits": 4,
+        "period": null
+      },
+      "gates": {
+        "divisible": true,
+        "indexed": true,
+        "trans0": true,
+        "bmp3": true,
+        "ram": true,
+        "pixels": true,
+        "clip_frac": true,
+        "trans0_used": true
+      },
+      "hints": []
+    },
+    {
+      "id": "R001-delta",
+      "method": "delta",
+      "output": "sprite_lab/experiments/round-001/delta/sprite.bmp",
+      "pass": true,
+      "composite": 0.881,
+      "scores": {
+        "pre_jitter": 1.714,
+        "post_jitter": 0.213,
+        "occupancy": 0.237,
+        "loop_ssim": 0.935,
+        "adj_ssim": 0.953,
+        "mid_contrast": 0.048,
+        "unique_colors": 5,
+        "bitmap_bytes": 4096,
+        "file_size": 4174,
+        "bits": 4,
+        "period": null
+      },
+      "gates": {
+        "divisible": true,
+        "indexed": true,
+        "trans0": true,
+        "bmp3": true,
+        "ram": true,
+        "pixels": true,
+        "clip_frac": true,
+        "trans0_used": true
+      },
+      "hints": []
+    },
+    {
+      "id": "R001-loop",
+      "method": "loop",
+      "output": "sprite_lab/experiments/round-001/loop/sprite.bmp",
+      "pass": true,
+      "composite": 0.735,
+      "scores": {
+        "pre_jitter": 1.298,
+        "post_jitter": 0.251,
+        "occupancy": 0.237,
+        "loop_ssim": 0.952,
+        "adj_ssim": 0.971,
+        "mid_contrast": 0.069,
+        "unique_colors": 5,
+        "bitmap_bytes": 4096,
+        "file_size": 4174,
+        "bits": 4,
+        "period": 12
+      },
+      "gates": {
+        "divisible": true,
+        "indexed": true,
+        "trans0": true,
+        "bmp3": true,
+        "ram": true,
+        "pixels": true,
+        "clip_frac": true,
+        "trans0_used": true
+      },
+      "hints": [
+        "adjacent frames are almost identical; try fewer --frames"
+      ]
+    }
+  ]
+}
